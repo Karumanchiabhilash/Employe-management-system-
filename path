@@ -1,0 +1,26 @@
+employee-management-system/
+│
+├── backend/
+│   ├── Dockerfile
+│   ├── package.json
+│   ├── server.js
+│   └── models/
+│       └── Employee.js
+│
+├── frontend/
+│   ├── Dockerfile
+│   ├── package.json
+│   └── src/
+│       ├── App.js
+│       └── components/
+│           └── EmployeeList.js
+│
+├── k8s/
+│   ├── mongo-deployment.yaml
+│   ├── backend-deployment.yaml
+│   ├── frontend-deployment.yaml
+│   └── services.yaml
+│
+└── .github/
+    └── workflows/
+        └── ci-cd.yaml
